@@ -1,0 +1,22 @@
+# ============================================================
+# fod.yaml  —  FOD Dataset for YOLOv8-seg (COCO format)
+# Fish Occlusion Dataset, Nature Scientific Data 2026
+# 14376 images | 144894 instances | 3 occlusion levels
+# ============================================================
+
+path: D:/cv_agriculture/data/FOD/data   # dataset root dir
+
+# Images dirs (relative to path)
+train: images/train
+val: images/val
+test: images/test
+
+# COCO-format annotation JSONs (used by pycocotools eval)
+train_json: annotations_split/instances_train.json
+val_json:   annotations_split/instances_val.json
+test_json:  annotations_split/instances_test.json
+
+# Classes
+nc: 1
+names:
+  0: fish

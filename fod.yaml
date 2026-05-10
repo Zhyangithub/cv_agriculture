@@ -1,0 +1,13 @@
+# FOD Dataset - Fish Occlusion Dataset
+# https://www.scidb.cn/detail?dataSetId=18f3f03b50e2422d8c5b0b953bbdfed3
+
+path: D:/cv_agriculture/data/FOD/data  # 数据集根目录
+train: images/train
+val: images/train    # val 图片也在 train 文件夹里，靠 JSON 控制
+test: images/test
+
+# 注意：使用 COCO JSON 模式时，下面的 nc/names 会被 JSON 覆盖
+# 但 ultralytics 训练时仍需要提供，用于显示
+nc: 1
+names:
+  0: fish

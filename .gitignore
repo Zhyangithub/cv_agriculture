@@ -1,0 +1,47 @@
+# Dataset files and generated data
+data/
+outputs/
+runs/
+results/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training caches and derived artifacts
+*.cache
+*.pkl
+
+# Model weights and exported artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.mlpackage
+
+# Images and media
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.gif
+*.mp4
+*.avi
+*.mov
+
+# Environment and local machine files
+.env
+.venv/
+venv/
+env/
+*.log
+.DS_Store
+Thumbs.db
